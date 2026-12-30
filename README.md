@@ -4,7 +4,7 @@
 
 I build autonomous AI systems that do real work — and verify it: autonomy inside deterministic guardrails, where AI reasons and deterministic systems enforce. My strength is taking an AI product from idea to production solo: agent architecture, quality-check and verification loops, and shipping systems real users depend on.
 
-I built the entire [aells.com](https://aells.com) platform myself, serving 300–400 subscriptions. Applied AI on top of models, not model training — comfortable building with any kind of AI system.
+I built [aells.com](https://aells.com), serving 300–400 subscriptions. Applied AI on top of models, not model training — comfortable building with any kind of AI system.
 
 Most of my work lives in private repositories. The contribution graph shows the activity; this page shows what it produced.
 
